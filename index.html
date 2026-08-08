@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Casualties Unknown — Web</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div id="controls">
+    <div class="keys">
+      <div class="key">W</div><div class="key">A</div><div class="key">S</div><div class="key">D</div>
+    </div>
+    <div class="desc">move</div>
+    <div class="keys"><div class="key">SPACE</div></div>
+    <div class="desc">jump</div>
+    <div class="keys"><div class="key">X</div></div>
+    <div class="desc">ragdoll</div>
+    <div class="keys"><div class="key">LMB</div></div>
+    <div class="desc">fire / yank hook</div>
+    <div class="keys"><div class="key">R</div></div>
+    <div class="desc">reset</div>
+  </div>
+  <div id="state"></div>
+  <div id="crosshair"></div>
+</div>
+
+<script src="lib/planck.min.js"></script>
+<script src="js/input.js"></script>
+<script src="js/render.js"></script>
+<script src="js/world.js"></script>
+<script src="js/ragdoll.js"></script>
+<script src="js/grapple.js"></script>
+<script src="js/player.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

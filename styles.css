@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #0d1117;
+  font-family: system-ui, sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+#controls {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  color: #c9d1d9;
+  font-size: 11px;
+  line-height: 1.5;
+  background: rgba(13, 17, 23, 0.6);
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#controls .keys {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+#controls .key {
+  min-width: 22px;
+  text-align: center;
+  padding: 2px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 600;
+}
+
+#controls .desc {
+  opacity: 0.8;
+  margin-bottom: 2px;
+}
+
+#state {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #c9d1d9;
+  font-size: 12px;
+  background: rgba(13, 17, 23, 0.6);
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#crosshair {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 80, 80, 0.9);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5);
+}
