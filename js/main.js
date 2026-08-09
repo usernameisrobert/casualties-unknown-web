@@ -27,8 +27,8 @@
   function playerCenter() {
     const t = player.P.torso.getPosition();
     const h = player.P.head.getPosition();
-    const f1 = player.P.footL.getPosition();
-    const f2 = player.P.footR.getPosition();
+    const f1 = player.P.footF.getPosition();
+    const f2 = player.P.footB.getPosition();
     return {
       x: (t.x + h.x + f1.x + f2.x) / 4,
       y: (t.y + h.y + f1.y + f2.y) / 4,
